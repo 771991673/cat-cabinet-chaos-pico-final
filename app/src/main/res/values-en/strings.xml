@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Cat Push &amp; Smash</string>
+    <string name="enter_gamepad">Enable sticks · Full Space</string>
+    <string name="exit_gamepad">Back to Shared Space</string>
+    <string name="switching">Switching…</string>
+    <string name="gamepad_unavailable">Stick controls unavailable. Point and drag to play.</string>
+    <string name="gamepad_help">Left stick to move · Right to look · A to push · X for view · Grip to hide · Press right stick to pause</string>
+</resources>

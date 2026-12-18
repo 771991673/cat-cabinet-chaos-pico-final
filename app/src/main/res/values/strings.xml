@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">猫猫推瓶砸瓷</string>
+    <string name="enter_gamepad">开启双摇杆 · 独占空间</string>
+    <string name="exit_gamepad">返回共享空间</string>
+    <string name="switching">正在切换…</string>
+    <string name="gamepad_unavailable">暂时无法开启双摇杆，请用射线点按或拖动。</string>
+    <string name="gamepad_help">左摇杆移动　右摇杆环视　A 推动　X 切视角　握把躲藏　按右摇杆暂停</string>
+</resources>
